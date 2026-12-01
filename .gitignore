@@ -1,0 +1,19 @@
+# Geheime databasegegevens (gebruik src/config.example.php als voorbeeld)
+src/config.php
+
+# Foto's die via het CMS zijn geüpload (alleen de beveiliging blijft in git)
+src/public/uploads/*
+!src/public/uploads/.htaccess
+!src/public/uploads/.gitkeep
+
+# Origineel videobestand (VP9) – alleen de omgezette H.264-versie gaat in git
+reel_*.mp4
+
+# Systeembestanden
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.log

@@ -1,0 +1,15 @@
+# Beveiliging: in deze map mogen nooit scripts worden uitgevoerd.
+# Alleen afbeeldingen uit het CMS horen hier.
+
+# PHP uitzetten (Apache met mod_php)
+<IfModule mod_php.c>
+  php_flag engine off
+</IfModule>
+
+# Scriptbestanden helemaal blokkeren
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+  Require all denied
+</FilesMatch>
+
+# Geen mappenlijst tonen
+Options -Indexes
